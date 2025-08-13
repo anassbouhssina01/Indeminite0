@@ -1,0 +1,58 @@
+# Dependencies
+**/[Dd]ependencies/
+
+# Mac
+.DS_Store
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2019 cache/options directory
+.vs/
+
+# Visual Studio Code cache/options directory
+.vscode/
+
+# Client-side dependency directories
+wwwroot/lib/
+node_modules/
+
+# IDE files
+*.sln.ide/
+
+# Rider files
+.idea/
+
+# Test files
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUnit
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+# MSTest
+[Tt]est[Rr]esults/
+
+# Dotnet Watcher
+hotreload.json
